@@ -1872,6 +1872,191 @@ By the end of this course, you will be able to:
 
 <br><br><br><br>
 
+<h1 align="center">MASTER SCHEDULE TABLES: 4-HOUR TO 12-HOUR OPTIONS</h1>
+
+<br><br>
+
+## SIDE NOTE
+These schedules are flexible and customizable. Choose the option that fits your lifestyle, energy levels, and commitments. The goal is consistent progress, not rigid perfection. You can always scale up or down as your situation changes.
+
+<br>
+
+### 4-HOUR SCHEDULE (WEEKEND WARRIOR)
+
+This schedule is best for hobbyists, students, or creators with very limited time. The day begins at 9:00 AM with a fifteen-minute morning preparation and research session where you set goals and save two to three content ideas. At 9:15 AM, you spend fifteen minutes preparing your script for the filming session.
+
+The main work starts at 9:30 AM with a one-hour batch filming session focused on YouTube and Instagram. During this time, you film one to two long-form videos and three Reels. You then take a fifteen-minute break at 10:30 AM to rest and hydrate. From 10:45 AM to 11:30 AM, you spend forty-five minutes on batch editing for both YouTube and Instagram, adding captions to your content.
+
+After a fifteen-minute break at 11:30 AM for a quick snack, you dedicate thirty minutes from 11:45 AM to 12:15 PM to community engagement across all platforms, replying to comments and engaging with your audience. At 12:15 PM, you spend fifteen minutes on a quick analytics review to note winning patterns. Finally, from 12:30 PM to 12:45 PM, you plan for your next session by setting specific goals. You end your session at 12:45 PM. The total active time for this schedule is four hours.
+
+<br>
+ 
+### 4-HOUR SCHEDULE (WEEKEND WARRIOR)
+
+**Best for:** creators with very limited time
+
+| Time | Duration | Activity | Platform Focus | Details | Status |
+|------|----------|----------|---------------|---------|--------|
+| 9:00 AM | 15 min | Morning prep and research | All | Set goals, save 2-3 ideas | ☐ |
+| 9:15 AM | 15 min | Script preparation | YouTube + Instagram | Prepare for filming | ☐ |
+| 9:30 AM | 1 hour | **BATCH FILMING** | YouTube + Instagram | Film 1-2 long-form + 3 Reels | ☐ |
+| 10:30 AM | 15 min | **BREAK** | - | Rest, hydrate | ☐ |
+| 10:45 AM | 45 min | **BATCH EDITING** | YouTube + Instagram | Edit, add captions | ☐ |
+| 11:30 AM | 15 min | **BREAK** | - | Quick snack | ☐ |
+| 11:45 AM | 30 min | Community engagement | All | Reply to comments, engage | ☐ |
+| 12:15 PM | 15 min | Quick analytics review | All | Note winning patterns | ☐ |
+| 12:30 PM | 15 min | Plan for next session | All | Set goals for next session | ☐ |
+| 12:45 PM | - | End of session | - | Done for the day | ☐ |
+
+**Total Active Time: 4 hours**
+
+<br><br>
+
+### 6-HOUR SCHEDULE (EVENING CREATOR)
+
+This schedule is best for creators with full-time jobs, parents, or busy professionals. The day begins at 6:00 PM with a fifteen-minute session where you prepare your workspace and hydrate. At 6:15 PM, you spend fifteen minutes on content research and planning, reviewing your ideas and setting a clear goal for the session.
+
+The main work starts at 6:30 PM with a one-hour batch filming session focused on YouTube and Instagram, where you film two long-form videos and three to five Reels. You then take a fifteen-minute break at 7:30 PM to rest and stretch. From 7:45 PM to 8:30 PM, you spend forty-five minutes on batch editing, adding captions to your content.
+
+After a fifteen-minute break at 8:30 PM to hydrate and have a quick snack, you dedicate thirty minutes from 8:45 PM to 9:15 PM to community engagement on Instagram and YouTube, replying to comments and direct messages. Following a fifteen-minute rest at 9:15 PM, you spend thirty minutes from 9:30 PM to 10:00 PM on batch writing for Medium and X, creating a thread or article. Finally, from 10:00 PM to 10:30 PM, you spend thirty minutes on analytics and strategy, doing a quick review and planning for the next day. You end your session at 10:30 PM and log off to relax. The total active time for this schedule is six hours.
+
+<br><br>
+
+### 6-HOUR SCHEDULE (EVENING CREATOR)
+
+**Best for:** Creators with full-time jobs or busy professionals
+
+| Time | Duration | Activity | Platform Focus | Details | Status |
+|------|----------|----------|---------------|---------|--------|
+| 6:00 PM | 15 min | Prepare for work session | - | Set up workspace, hydrate | ☐ |
+| 6:15 PM | 15 min | Content research and planning | All | Review ideas, set goal for session | ☐ |
+| 6:30 PM | 1 hour | **BATCH FILMING** | YouTube + Instagram | Film 2 long-form + 3-5 Reels | ☐ |
+| 7:30 PM | 15 min | **BREAK** | - | Rest, stretch | ☐ |
+| 7:45 PM | 45 min | **BATCH EDITING** | YouTube + Instagram | Edit, add captions | ☐ |
+| 8:30 PM | 15 min | **BREAK** | - | Hydrate, quick snack | ☐ |
+| 8:45 PM | 30 min | Community engagement | Instagram + YouTube | Reply to comments and DMs | ☐ |
+| 9:15 PM | 15 min | **BREAK** | - | Short rest | ☐ |
+| 9:30 PM | 30 min | Batch writing | Medium + X | Write thread or article | ☐ |
+| 10:00 PM | 30 min | Analytics and strategy | All | Quick review, plan next day | ☐ |
+| 10:30 PM | - | End of session | - | Log off, relax | ☐ |
+
+**Total Active Time: 6 hours**
+
+<br><br>
+
+### 8-HOUR SCHEDULE (PART-TIME CREATOR)
+
+This schedule is best for part-time creators, students, or those with flexible work hours. The day begins at 7:00 AM with a thirty-minute wake-up and morning routine where you hydrate, freshen up, and set intentions. At 7:30 AM, you take a fifteen-minute break to prepare for deep work. From 7:45 AM to 8:00 AM, you spend fifteen minutes planning your day and researching, setting priorities and saving three content ideas.
+
+The main work starts at 8:00 AM with a one-and-a-half-hour batch filming session focused on YouTube and Instagram, where you film two to three long-form videos and three to five Reels. You take a fifteen-minute break at 9:30 AM to rest your eyes and stretch. From 9:45 AM to 10:45 AM, you spend one hour on batch editing, adding captions to your content.
+
+After a fifteen-minute break at 10:45 AM to hydrate and have a quick snack, you dedicate one hour from 11:00 AM to 12:00 PM to community engagement on Instagram and YouTube, replying to comments and direct messages. You then take a thirty-minute lunch break at 12:00 PM to eat, rest, and recharge. Following a fifteen-minute rest at 12:30 PM, you spend thirty minutes from 12:45 PM to 1:15 PM on batch writing for Medium and X, creating one article or thread.
+
+After a fifteen-minute break at 1:15 PM to stretch and hydrate, you spend thirty minutes from 1:30 PM to 2:00 PM on community engagement for Medium and X, replying and sharing insights. You then take a fifteen-minute break at 2:00 PM for a quick rest. From 2:15 PM to 2:45 PM, you spend thirty minutes on analytics review across all platforms, noting key metrics and winners. Finally, from 2:45 PM to 3:00 PM, you spend fifteen minutes on strategy planning, planning your next three to five content pieces. You end your structured day at 3:00 PM and review your progress. The total active time for this schedule is eight hours.
+
+<br><br>
+
+### 8-HOUR SCHEDULE (PART-TIME CREATOR)
+
+**Best for:** Part-time creators those with flexible work hours
+
+| Time | Duration | Activity | Platform Focus | Details | Status |
+|------|----------|----------|---------------|---------|--------|
+| 7:00 AM | 30 min | Wake up and morning routine | - | Hydrate, freshen up, set intentions | ☐ |
+| 7:30 AM | 15 min | **BREAK** | - | Prepare for deep work | ☐ |
+| 7:45 AM | 15 min | Plan day and research | All | Set priorities, save 3 content ideas | ☐ |
+| 8:00 AM | 1.5 hours | **BATCH FILMING** | YouTube + Instagram | Film 2-3 long-form and 3-5 Reels | ☐ |
+| 9:30 AM | 15 min | **BREAK** | - | Rest eyes, stretch | ☐ |
+| 9:45 AM | 1 hour | **BATCH EDITING** | YouTube + Instagram | Edit content, add captions | ☐ |
+| 10:45 AM | 15 min | **BREAK** | - | Hydrate, quick snack | ☐ |
+| 11:00 AM | 1 hour | Community engagement | Instagram + YouTube | Reply to comments and DMs | ☐ |
+| 12:00 PM | 30 min | Lunch break | - | Eat, rest, recharge | ☐ |
+| 12:30 PM | 15 min | **BREAK** | - | Short rest | ☐ |
+| 12:45 PM | 30 min | Batch writing | Medium + X | Write 1 article or thread | ☐ |
+| 1:15 PM | 15 min | **BREAK** | - | Stretch, hydrate | ☐ |
+| 1:30 PM | 30 min | Community engagement | Medium + X | Reply, engage, share | ☐ |
+| 2:00 PM | 15 min | **BREAK** | - | Quick rest | ☐ |
+| 2:15 PM | 30 min | Analytics review | All | Review key metrics, note winners | ☐ |
+| 2:45 PM | 15 min | Strategy planning | All | Plan next 3-5 content pieces | ☐ |
+| 3:00 PM | - | End of structured day | - | Review progress | ☐ |
+
+**Total Active Time: 8 hours**
+
+<br>
+
+### 12-HOUR SCHEDULE (FULL-TIME CREATOR)
+
+This schedule is best for full-time creators, dedicated professionals, or those building a primary income. The day begins at 5:00 AM with a fifteen-minute wake-up and morning routine where you hydrate, stretch, and freshen up. At 5:15 AM, you spend fifteen minutes on mindfulness or meditation to clear your mind and set intentions. From 5:30 AM to 6:00 AM, you spend thirty minutes on light exercise or walking to boost energy and improve focus.
+
+At 6:00 AM, you take thirty minutes for breakfast and passive consumption, scrolling feeds, saving ideas, and eating mindfully. You then take a fifteen-minute break at 6:30 AM to rest and prepare for deep work. From 6:45 AM to 7:00 AM, you spend fifteen minutes planning the day and prioritizing tasks, reviewing goals and setting your top three priorities.
+
+The research block starts at 7:00 AM with thirty minutes of content research and inspiration across YouTube, Instagram, Medium, and X, where you save three to five content ideas and note trends. You take a fifteen-minute break at 7:30 AM to stretch and hydrate. From 7:45 AM to 8:00 AM, you spend fifteen minutes on scriptwriting and shot list preparation for YouTube and Instagram.
+
+The main work starts at 8:00 AM with a two-hour batch filming session for YouTube and Instagram, where you film three to five long-form videos and five to eight Reels. You take a fifteen-minute break at 10:00 AM to rest your eyes and walk around. From 10:15 AM to 11:45 AM, you spend one-and-a-half hours on batch editing, editing long-form content and Reels and adding captions.
+
+After a fifteen-minute break at 11:45 AM to stretch, hydrate, and have a quick snack, you take a thirty-minute lunch break at 12:00 PM to eat and recharge. From 12:30 PM to 12:45 PM, you spend fifteen minutes on passive consumption and idea saving across all platforms. Following a fifteen-minute break at 12:45 PM, you begin community engagement at 1:00 PM with thirty minutes on Instagram, replying to comments, DMs, and Stories. At 1:30 PM, you spend thirty minutes on YouTube community engagement, replying to comments and Community posts.
+
+You take a fifteen-minute break at 2:00 PM to hydrate and take a quick walk. From 2:15 PM to 2:30 PM, you spend fifteen minutes on community engagement for Medium, replying to responses and engaging with readers. From 2:30 PM to 3:00 PM, you spend thirty minutes on community engagement for X, replying and sharing insights.
+
+After a fifteen-minute break at 3:00 PM to rest, snack, and recharge, you spend one hour from 3:15 PM to 4:15 PM on batch writing and repurposing for Medium and X, writing articles, creating threads, and repurposing scripts. Following a fifteen-minute break at 4:15 PM to stretch and prepare for analytics review, you spend thirty minutes from 4:30 PM to 5:00 PM on analytics and performance review across all platforms, reviewing metrics and identifying winning content. You end your structured day at 5:00 PM, reviewing progress and planning for tomorrow. The total active time for this schedule is twelve hours.
+
+<br><br>
+
+### 12-HOUR SCHEDULE (FULL-TIME CREATOR)
+
+**Best for:** Full-time creators, dedicated professionals, or those building a primary income
+
+| Time | Duration | Activity | Platform Focus | Details | Status |
+|------|----------|----------|---------------|---------|--------|
+| 5:00 AM | 15 min | Wake up and morning routine | - | Hydrate, stretch, freshen up | ☐ |
+| 5:15 AM | 15 min | Mindfulness or meditation | - | Clear mind, set intentions for the day | ☐ |
+| 5:30 AM | 30 min | Light exercise or walk | - | Boost energy, improve focus | ☐ |
+| 6:00 AM | 30 min | Breakfast and passive consumption | All | Scroll feeds, save ideas, eat mindfully | ☐ |
+| 6:30 AM | 15 min | **BREAK** | - | Rest, relax, prepare for deep work | ☐ |
+| 6:45 AM | 15 min | Plan the day and prioritize tasks | All | Review goals, set top 3 priorities | ☐ |
+| 7:00 AM | 30 min | Content research and inspiration | YouTube, Instagram, Medium, X | Save 3-5 content ideas, note trends | ☐ |
+| 7:30 AM | 15 min | **BREAK** | - | Stretch, hydrate | ☐ |
+| 7:45 AM | 15 min | Scriptwriting and shot list preparation | YouTube, Instagram | Prepare scripts for filming session | ☐ |
+| 8:00 AM | 2 hours | **BATCH FILMING** | YouTube + Instagram | Film 3-5 long-form and 5-8 Reels | ☐ |
+| 10:00 AM | 15 min | **BREAK** | - | Rest eyes, walk around | ☐ |
+| 10:15 AM | 1.5 hours | **BATCH EDITING** | YouTube + Instagram | Edit long-form, Reels, add captions | ☐ |
+| 11:45 AM | 15 min | **BREAK** | - | Stretch, hydrate, quick snack | ☐ |
+| 12:00 PM | 30 min | Lunch break | - | Eat, rest, recharge | ☐ |
+| 12:30 PM | 15 min | Passive consumption and idea saving | All | Scroll feeds, save interesting content | ☐ |
+| 12:45 PM | 15 min | **BREAK** | - | Short rest before afternoon work | ☐ |
+| 1:00 PM | 30 min | Community engagement | Instagram | Reply to comments, DMs, Stories | ☐ |
+| 1:30 PM | 30 min | Community engagement | YouTube | Reply to comments, Community posts | ☐ |
+| 2:00 PM | 15 min | **BREAK** | - | Hydrate, quick walk | ☐ |
+| 2:15 PM | 15 min | Community engagement | Medium | Reply to responses, engage with readers | ☐ |
+| 2:30 PM | 30 min | Community engagement | X (Twitter) | Reply, engage, share insights | ☐ |
+| 3:00 PM | 15 min | **BREAK** | - | Rest, snack, recharge | ☐ |
+| 3:15 PM | 1 hour | **BATCH WRITING & REPURPOSING** | Medium + X | Write articles, create threads, repurpose scripts | ☐ |
+| 4:15 PM | 15 min | **BREAK** | - | Stretch, prepare for analytics review | ☐ |
+| 4:30 PM | 30 min | Analytics and performance review | YouTube + Instagram + Medium + X | Review metrics, identify winning content | ☐ |
+| 5:00 PM | - | End of structured day | - | Review progress, plan for tomorrow | ☐ |
+
+**Total Active Time: 12 hours**
+ 
+<br><br>
+
+## COMPARISON SUMMARY
+
+The four-hour schedule is best for weekend warriors. It includes one hour of filming, forty-five minutes of editing, thirty minutes of community engagement, and thirty minutes of analytics and strategy, with thirty minutes of breaks. The weekly content output is low to medium.
+
+The six-hour schedule is best for evening creators. It includes one hour of filming, forty-five minutes of editing, forty-five minutes of community engagement, and thirty minutes of analytics and strategy, with one hour of breaks. The weekly content output is medium.
+
+The eight-hour schedule is best for part-time creators. It includes one-and-a-half hours of filming, one hour of editing, one-and-a-half hours of community engagement, and forty-five minutes of analytics and strategy, with one hour and forty-five minutes of breaks. The weekly content output is medium to high.
+
+The twelve-hour schedule is best for full-time creators. It includes two hours of filming, one-and-a-half hours of editing, one-and-a-half hours of community engagement, and one hour of analytics and strategy, with two-and-a-half hours of breaks. The weekly content output is high. All four schedules cover all four platforms.
+
+<br>
+
+## QUICK SELECTION GUIDE
+
+If you are a full-time creator or building your primary income, choose the twelve-hour schedule. If you are a part-time creator with flexible hours, choose the eight-hour schedule. If you are working a full-time job and can only create in the evenings, choose the six-hour schedule. If you are a student or hobbyist with very limited time, choose the four-hour schedule.
+ 
+<br><br><br><br>
+
 <h1 align="center">THE COMPLETE BLUEPRINT TO A SUCCESSFUL YOUTUBE JOURNEY IN THE AI ERA.</h1>
 
 <br><br>
